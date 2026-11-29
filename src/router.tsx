@@ -10,6 +10,7 @@ import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { TOKEN_KEY } from './api/client';
 import Login from './pages/Login';
+import PartnerLanding from './pages/PartnerLanding';
 import ForgotPassword from './pages/ForgotPassword';
 import JoinTeam from './pages/JoinTeam';
 import SetPassword from './pages/SetPassword';
@@ -27,22 +28,20 @@ const RequireAuth: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     return <>{children}</>;
 };
 
+const PartnerHome: React.FC = () => (
+    localStorage.getItem(TOKEN_KEY) ? <Dashboard /> : <PartnerLanding />
+);
+
 const AppRouter: React.FC = () => (
     <BrowserRouter>
         <Routes>
+            <Route path="/apply" element={<PartnerLanding key="apply" application />} />
             <Route path="/join-team" element={<JoinTeam />} />
             <Route path="/set-password" element={<SetPassword />} />
             <Route path="/login" element={<Login />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
 
-            <Route
-                path="/"
-                element={
-                    <RequireAuth>
-                        <Dashboard />
-                    </RequireAuth>
-                }
-            />
+            <Route path="/" element={<PartnerHome />} />
             <Route
                 path="/products"
                 element={
