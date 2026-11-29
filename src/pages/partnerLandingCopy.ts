@@ -1,0 +1,58 @@
+export const landingCopy = {
+  en: {
+    signIn: 'Partner sign in', start: 'Become a Partner', programme: 'The Sribees Partner programme',
+    title: 'Share Sribees. Earn commission.',
+    intro: 'Introduce shoppers to Sribees Online with your referral code. When they make eligible purchases, you can earn commission.',
+    learn: 'How it works', steps: [
+      ['Apply online', 'Verify your email and submit your application.'],
+      ['Share your code', 'Once approved, use your referral code to introduce new shoppers.'],
+      ['Track your earnings', 'See eligible commissions and manage your available balance in the Partner Portal.'],
+    ],
+    faq: 'Frequently asked questions', questions: [
+      ['How much commission can I earn?', 'The rate varies by product. Commission is calculated on the applicable selling price after discounts.'],
+      ['How do I withdraw earnings?', 'Request a bank withdrawal from your available Partner Wallet balance in the Portal.'],
+    ],
+    applyTitle: 'Apply to become a Partner', emailIntro: 'Enter your email. If you already use Sribees Online, use the email on that account.',
+    email: 'Email address', fullName: 'Full name', send: 'Email my verification link', sending: 'Sending…',
+    sent: 'Check your email for a link to continue. If the link doesn’t arrive, check that you entered the correct address. Check your junk folder too.',
+    change: 'Use a different email', passwordIntro: 'Choose the password you’ll use in the Partner Portal after approval.',
+    password: 'Partner Portal password', confirm: 'Confirm password', passwordHelp: 'Use at least 8 characters.',
+    submit: 'Submit application', submitting: 'Submitting…', mismatch: 'Passwords must match.',
+    approvedStep: 'Application submitted', approvedDetail: 'Your application is pending review. Once approved, sign in with your Sribees email and Partner Portal password.',
+    alreadyPending: 'An application is already under review. Use the password you set with your original application once approved.',
+    retry: 'Request a new link', expired: 'This verification link has expired or has already been used. Request a new link to continue.',
+    existing: 'A Partner account may already be linked to this email. Try signing in or contact Sribees support.',
+    profile: 'Add your full name and email in your Sribees account, then request a new link.',
+    rate: 'Too many requests. Try again later.',
+    error: 'Something went wrong. Please try again.', support: 'Contact support', back: 'Back to Partner programme',
+  },
+  si: {
+    signIn: 'Partner පිවිසුම', start: 'Partner කෙනෙකු වන්න', programme: 'Sribees Partner වැඩසටහන',
+    title: 'Sribees හඳුන්වා දෙන්න. කොමිස් උපයන්න.',
+    intro: 'ඔබේ referral code එකෙන් අලුත් පාරිභෝගිකයන් Sribees Online වෙත හඳුන්වා දෙන්න. ඔවුන් කරන සුදුසු මිලදී ගැනීම්වලින් ඔබට කොමිස් ලැබෙනවා.',
+    learn: 'ක්‍රියා කරන ආකාරය', steps: [
+      ['අයදුම් කරන්න', 'ඔබේ email එක තහවුරු කර අයදුම්පත යවන්න.'],
+      ['ඔබේ code එක බෙදාගන්න', 'අනුමැතිය ලැබුණු පසු referral code එකෙන් අලුත් පාරිභෝගිකයන් හඳුන්වා දෙන්න.'],
+      ['ආදායම බලන්න', 'ලැබෙන කොමිස් සහ ලබාගත හැකි ශේෂය Partner Portal එකෙන් බලන්න.'],
+    ],
+    faq: 'නිතර අසන ප්‍රශ්න', questions: [
+      ['කොමිස් එක කොපමණද?', 'කොමිස් ප්‍රතිශතය භාණ්ඩය අනුව වෙනස් වෙනවා. අදාළ වට්ටම් අඩු කළ පසු විකුණුම් මිල මත කොමිස් ගණනය කරනවා.'],
+      ['ආදායම ලබාගන්නේ කොහොමද?', 'Partner Portal එකේ Partner Wallet ශේෂයෙන් බැංකු ගිණුමකට මුදල් ලබාගැනීමට ඉල්ලීමක් යවන්න පුළුවන්.'],
+    ],
+    applyTitle: 'Partner කෙනෙකු වීමට අයදුම් කරන්න', emailIntro: 'ඔබේ email එක ඇතුළත් කරන්න. ඔබට දැනටමත් Sribees Online ගිණුමක් තිබේ නම්, එම ගිණුමේ email එක භාවිත කරන්න.',
+    email: 'Email ලිපිනය', fullName: 'සම්පූර්ණ නම', send: 'තහවුරු කිරීමේ සබැඳිය යවන්න', sending: 'යවමින්…',
+    sent: 'ඉදිරියට යාමට email එකෙන් සබැඳියක් ලැබෙයි. එය නොලැබුණොත් email ලිපිනය සහ Junk folder එක පරීක්ෂා කරන්න.',
+    change: 'වෙනත් email එකක් භාවිත කරන්න', passwordIntro: 'අනුමැතිය ලැබුණු පසු Partner Portal එකට පිවිසීමට භාවිත කරන මුරපදය තෝරන්න.',
+    password: 'Partner Portal මුරපදය', confirm: 'මුරපදය තහවුරු කරන්න', passwordHelp: 'අවම වශයෙන් අක්ෂර 8ක් භාවිත කරන්න.',
+    submit: 'අයදුම්පත යවන්න', submitting: 'යවමින්…', mismatch: 'මුරපද දෙක සමාන විය යුතුයි.',
+    approvedStep: 'අයදුම්පත යැව්වා', approvedDetail: 'ඔබේ අයදුම්පත සමාලෝචනය සඳහා යොමු කළා. අනුමැතිය ලැබුණු පසු Sribees email එක සහ Partner Portal මුරපදය භාවිත කර පිවිසෙන්න.',
+    alreadyPending: 'ඔබේ කලින් අයදුම්පත දැනට සමාලෝචනය වෙමින් තිබෙනවා. අනුමැතිය ලැබුණු පසු එදා තෝරාගත් මුරපදය භාවිත කරන්න.',
+    retry: 'අලුත් සබැඳියක් ඉල්ලන්න', expired: 'මෙම සබැඳිය කල් ඉකුත් වී හෝ භාවිත කර තිබෙනවා. අලුත් සබැඳියක් ඉල්ලන්න.',
+    existing: 'මෙම email එකට Partner ගිණුමක් සම්බන්ධ වී තිබිය හැකියි. පිවිසීමට උත්සාහ කරන්න හෝ Sribees සහාය අමතන්න.',
+    profile: 'Sribees ගිණුමට සම්පූර්ණ නම සහ email එක ඇතුළත් කර අලුත් සබැඳියක් ඉල්ලන්න.',
+    rate: 'ඉල්ලීම් වැඩියි. පසුව නැවත උත්සාහ කරන්න.',
+    error: 'ගැටලුවක් ඇති වුණා. නැවත උත්සාහ කරන්න.', support: 'සහාය අමතන්න', back: 'Partner වැඩසටහන වෙත',
+  },
+};
+
+export type LandingLanguage = keyof typeof landingCopy;
